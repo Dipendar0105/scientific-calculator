@@ -1,0 +1,256 @@
+/* ===================================
+   DARK THEME
+=================================== */
+
+body.dark-mode{
+    background:#0f172a;
+    color:#f8fafc;
+}
+
+/* ===================================
+   CALCULATOR
+=================================== */
+
+body.dark-mode .calculator{
+
+    background:#1e293b;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.45);
+
+}
+
+/* ===================================
+   TOP BAR
+=================================== */
+
+body.dark-mode .top-bar h2{
+
+    color:#f8fafc;
+
+}
+
+body.dark-mode .top-buttons button{
+
+    background:#334155;
+
+    color:white;
+
+}
+
+body.dark-mode .top-buttons button:hover{
+
+    background:#3b82f6;
+
+}
+
+/* ===================================
+   DISPLAY
+=================================== */
+
+body.dark-mode .display{
+
+    background:#0f172a;
+
+    border:2px solid #334155;
+
+}
+
+body.dark-mode #expression{
+
+    color:#94a3b8;
+
+}
+
+body.dark-mode #result{
+
+    color:#ffffff;
+
+}
+
+/* ===================================
+   NORMAL BUTTONS
+=================================== */
+
+body.dark-mode .button-grid button{
+
+    background:#334155;
+
+    color:white;
+
+}
+
+body.dark-mode .button-grid button:hover{
+
+    background:#475569;
+
+}
+
+/* ===================================
+   NUMBER BUTTONS
+=================================== */
+
+body.dark-mode .button-grid button:not(.scientific):not(.function):not(.equal):not(.delete){
+
+    background:#475569;
+
+}
+
+body.dark-mode .button-grid button:not(.scientific):not(.function):not(.equal):not(.delete):hover{
+
+    background:#64748b;
+
+}
+
+/* ===================================
+   SCIENTIFIC
+=================================== */
+
+body.dark-mode .scientific{
+
+    background:#2563eb !important;
+
+    color:white;
+
+}
+
+body.dark-mode .scientific:hover{
+
+    background:#1d4ed8 !important;
+
+}
+
+/* ===================================
+   MEMORY
+=================================== */
+
+body.dark-mode .function{
+
+    background:#3b82f6 !important;
+
+}
+
+body.dark-mode .function:hover{
+
+    background:#2563eb !important;
+
+}
+
+/* ===================================
+   DELETE
+=================================== */
+
+body.dark-mode .delete{
+
+    background:#ef4444 !important;
+
+}
+
+body.dark-mode .delete:hover{
+
+    background:#dc2626 !important;
+
+}
+
+/* ===================================
+   EQUAL
+=================================== */
+
+body.dark-mode .equal{
+
+    background:#22c55e !important;
+
+}
+
+body.dark-mode .equal:hover{
+
+    background:#16a34a !important;
+
+}
+
+/* ===================================
+   HISTORY PANEL
+=================================== */
+
+body.dark-mode .history-panel{
+
+    background:#1e293b;
+
+    color:white;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.45);
+
+}
+
+body.dark-mode #historyList li{
+
+    background:#334155;
+
+    color:white;
+
+}
+
+body.dark-mode #clearHistory{
+
+    background:#ef4444;
+
+}
+
+body.dark-mode #clearHistory:hover{
+
+    background:#dc2626;
+
+}
+
+/* ===================================
+   SWITCH
+=================================== */
+
+body.dark-mode .slider{
+
+    background:#475569;
+
+}
+
+body.dark-mode input:checked + .slider{
+
+    background:#22c55e;
+
+}
+
+/* ===================================
+   INPUTS & TEXT
+=================================== */
+
+body.dark-mode input{
+
+    color:white;
+
+}
+
+body.dark-mode span{
+
+    color:#f8fafc;
+
+}
+
+/* ===================================
+   SMOOTH TRANSITIONS
+=================================== */
+
+body,
+.calculator,
+.history-panel,
+.display,
+.button-grid button,
+.top-buttons button,
+.slider,
+#result,
+#expression{
+
+    transition:
+        background .3s ease,
+        color .3s ease,
+        border .3s ease,
+        box-shadow .3s ease;
+
+}

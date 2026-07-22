@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Scientific Calculator</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/themes.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="calculator">
+
+<div class="top-bar">
+
+<h2>Scientific Calculator</h2>
+
+<div class="top-buttons">
+
+<button id="themeBtn">🌙</button>
+
+<button id="historyBtn">📜</button>
+
+</div>
+
+</div>
+
+
+<div class="display">
+
+<div id="expression"></div>
+
+<input
+type="text"
+id="result"
+readonly
+placeholder="0">
+
+</div>
+
+
+<div class="button-grid">
+
+<button class="function">MC</button>
+<button class="function">MR</button>
+<button class="function">M+</button>
+<button class="function">M-</button>
+<button class="delete">DEL</button>
+<button class="delete">AC</button>
+
+<button class="scientific">sin</button>
+<button class="scientific">cos</button>
+<button class="scientific">tan</button>
+<button class="scientific">log</button>
+<button class="scientific">ln</button>
+<button class="scientific">√</button>
+
+<button class="scientific">x²</button>
+<button class="scientific">x³</button>
+<button class="scientific">xʸ</button>
+<button class="scientific">π</button>
+<button class="scientific">e</button>
+<button class="scientific">!</button>
+
+<button>(</button>
+<button>)</button>
+<button>%</button>
+<button>/</button>
+<button>*</button>
+<button>-</button>
+
+<button>7</button>
+<button>8</button>
+<button>9</button>
+<button>+</button>
+<button>Ans</button>
+<button>|x|</button>
+
+<button>4</button>
+<button>5</button>
+<button>6</button>
+<button>.</button>
+<button>EXP</button>
+<button>1/x</button>
+
+<button>1</button>
+<button>2</button>
+<button>3</button>
+<button>00</button>
+<button>∛</button>
+<button>Mod</button>
+
+<button class="zero">0</button>
+
+<button class="equal">=</button>
+
+</div>
+
+<div class="bottom">
+
+<span>Degree Mode</span>
+
+<label class="switch">
+
+<input type="checkbox"
+id="mode">
+
+<span class="slider"></span>
+
+</label>
+
+</div>
+
+</div>
+
+<div class="history-panel">
+
+<h3>History</h3>
+
+<ul id="historyList">
+
+</ul>
+
+<button id="clearHistory">
+
+Clear History
+
+</button>
+
+</div>
+
+</div>
+
+<script src="js/calculator.js"></script>
+<script src="js/scientific.js"></script>
+<script src="js/history.js"></script>
+<script src="js/keyboard.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+
+</html>
